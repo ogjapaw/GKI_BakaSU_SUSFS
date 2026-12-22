@@ -184,17 +184,17 @@
     {
       "date": "2026-04",
       "kernel": "5.10.252",
-      "revision": "r6"
+      "revision": "r7"
     },
     {
       "date": "2026-07",
       "kernel": "5.10.257",
-      "revision": "r4"
+      "revision": "r5"
     },
     {
       "date": "2026-10",
       "kernel": "5.10.269",
-      "revision": "r3"
+      "revision": "r4"
     },
     {
       "date": "lts",
